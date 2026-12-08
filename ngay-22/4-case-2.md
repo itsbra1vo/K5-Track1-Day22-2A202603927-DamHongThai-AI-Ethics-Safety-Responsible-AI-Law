@@ -24,8 +24,8 @@
 | 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu để kết luận. **Giả thuyết: model và/hoặc system message/rubric grounding**, vì thí nghiệm dùng GPT-4o zero-shot với rubric nhưng chênh lệch điểm vẫn lớn; bài nghiên cứu không xác định nguyên nhân kỹ thuật cụ thể. [1] |
 | 5. Harm xảy ra là gì? | **Đã xảy ra trong thử nghiệm:** bài luận nhận điểm thấp hơn điểm người chấm và sai khác theo nhóm. **Nguy cơ nếu triển khai:** học sinh bị điểm thấp không phản ánh năng lực, ảnh hưởng phản hồi học tập hoặc cơ hội nếu điểm được dùng cho quyết định quan trọng. |
 | 6. Harm lens | Mất cơ hội; đối xử bất bình đẳng; tổn hại phẩm giá do đánh giá không công bằng. |
-| 7. Severity | Chưa đủ dữ liệu để đánh giá hậu quả thực tế: bài nghiên cứu đo độ lệch điểm, không đo tác động lên học bạ, xét tuyển hay cơ hội của học sinh. [1] |
+| 7. Severity | Chưa đủ dữ liệu để đánh giá |
 | 8. Scale | 13.121 bài luận trong bộ dữ liệu được chấm trong nghiên cứu; không đồng nghĩa 13.121 học sinh đã chịu quyết định bất lợi ngoài đời. [1] |
-| 9. Probability | Chưa đủ dữ liệu để đánh giá xác suất một học sinh cụ thể bị ảnh hưởng trong môi trường sử dụng thực tế. Tỷ lệ khớp 30% là chỉ số độ khớp điểm của thử nghiệm, không phải xác suất bị chấm sai theo nghĩa phổ quát. [1] |
-| 10. Frequency | Chưa đủ dữ liệu để đánh giá tần suất trong vận hành thực tế; đây là một lần đánh giá theo thiết lập nghiên cứu. |
-| 11. Vì sao? | Nghiên cứu có con số về độ khớp và chênh lệch điểm trên 13.121 bài, nhưng không theo dõi quyết định giáo dục hoặc hậu quả với học sinh. Vì vậy chỉ mô tả được sai khác đầu ra trong thử nghiệm, chưa thể chấm mức độ/tần suất tổn hại thực tế. [1] |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Nghiên cứu báo độ khớp chính xác khoảng 30%, điểm trung bình và chênh lệch điểm trên 13.121 bài luận; các số này mô tả đầu ra thử nghiệm, không cho biết xác suất một học sinh bị hại, mức severity theo thang worksheet, tần suất vận hành hay hậu quả giáo dục thực tế. [1] |

@@ -24,8 +24,8 @@
 | 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu để xác định điểm bắt đầu lỗi trong kiến trúc. **Giả thuyết: system message và thiết kế tương tác**, vì GPT Tutor được cấu hình cho gợi ý và lời giải do giáo viên cung cấp, còn GPT Base không có các rào chắn đó. [1] |
 | 5. Harm xảy ra là gì? | **Đã xảy ra trong nghiên cứu:** học sinh nhóm GPT Base có điểm trung bình thấp hơn ở bài kiểm tra không dùng tài nguyên. Giáo viên/nhà trường có nguy cơ đánh giá sai mức độ nắm bài nếu chỉ nhìn bài làm có trợ giúp. |
 | 6. Harm lens | Mất cơ hội học tập / learning loss; thông tin sai có thể là yếu tố phụ vì tác giả báo GPT Base đôi khi trả lời sai. |
-| 7. Severity | Trung bình: kết quả học tập giảm trong bài kiểm tra kế tiếp, nhưng nghiên cứu không đo hậu quả học tập dài hạn. [1] |
+| 7. Severity | Chưa đủ dữ liệu để đánh giá. Nghiên cứu đo được chênh lệch điểm bài kiểm tra độc lập, nhưng không cung cấp thang quy đổi kết quả đó sang các mức severity của worksheet hay đo hậu quả dài hạn. [1] |
 | 8. Scale | Gần 1.000 học sinh ở một trường; phân tích chính có 2.848 quan sát học sinh-buổi. Không suy rộng phạm vi ảnh hưởng ngoài mẫu nghiên cứu. [1] |
 | 9. Probability | Chưa đủ dữ liệu để đánh giá tỷ lệ xảy ra trong triển khai thông thường; hiệu ứng 17% là chênh lệch điểm trung bình giữa các nhóm của thử nghiệm, không phải xác suất học sinh bị hại. [1] |
-| 10. Frequency | Chưa đủ dữ liệu để đánh giá tần suất tổn hại ngoài bốn buổi nghiên cứu. |
-| 11. Vì sao? | Mức độ dựa trên bài kiểm tra độc lập có kết quả giảm 17% ở nhóm GPT Base. Quy mô xác định được chỉ là một trường, gần 1.000 học sinh; bài báo không cung cấp xác suất từng học sinh bị ảnh hưởng hay tần suất trong thực tế dài hạn. [1] |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Bài báo đo điểm bài kiểm tra độc lập thấp hơn 17% ở nhóm GPT Base và cho biết nghiên cứu diễn ra qua bốn buổi học; nhưng không xác định mức severity theo thang worksheet, xác suất cá nhân chịu hại, hay tần suất tổn hại trong vận hành dài hạn. Quy mô mẫu được báo cáo là gần 1.000 học sinh tại một trường. [1] |
